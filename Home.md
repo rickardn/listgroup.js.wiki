@@ -12,3 +12,8 @@ Enable list group via JavaScript:
 ### Options
 
     click
+
+| Name | Type | Default | Description
+|:------|:------|:---------|:---------------
+| animation | boolean | true | Apply a CSS fade transition to the popover
+| click     | function | '' | If a function is given, it will be called with its `this` reference set to the list group item element that was clicked.
