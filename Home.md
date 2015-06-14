@@ -1,15 +1,15 @@
-Welcome to the listgroup.js wiki!
+# Welcome to the listgroup.js wiki!
 
 For examples and usage see http://rickardn.github.io/listgroup.js/
 
-# JavaScript API
+## JavaScript API
 
-## Usage
+### Usage
 Enable list group via JavaScript:
 
     $('#example').listgroup(options)
 
-### Options
+#### Options
 Options can be passed via data attributes or JavaScript.
 
 | Name | Type | Default | Description
